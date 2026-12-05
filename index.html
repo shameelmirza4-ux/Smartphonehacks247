@@ -916,8 +916,8 @@
         <h2>Explore Topics</h2>
         <div class="topic-chips">
           <button class="topic-chip" onclick="filterByCategory('all')">Home</button>
-          <button class="topic-chip" onclick="filterByCat
-                      <button class="topic-chip" onclick="filterByCategory('Reviews')">Reviews</button>
+          <button class="topic-chip" onclick="filterByCategory('News')">News</button>
+          <button class="topic-chip" onclick="filterByCategory('Reviews')">Reviews</button>
           <button class="topic-chip" onclick="filterByCategory('Hacks')">Tips & Hacks</button>
           <button class="topic-chip" onclick="filterByCategory('Android')">Android</button>
           <button class="topic-chip" onclick="filterByCategory('Battery')">Battery</button>
@@ -1038,13 +1038,77 @@
     </div>
   </div>
 
-  <!-- Load Posts Data -->
-  <script src="posts.js?v=20261127"></script>
+  <!-- Fallback Posts Data (used if posts.js has an error or is missing) -->
+  <script>
+    window.FALLBACK_POSTS = [
+      {
+        slug: "5-secret-battery-settings-to-turn-off-now",
+        title: "5 Secret Battery Settings You Need to Turn OFF Right Now",
+        category: "Battery",
+        author: "Editorial Team",
+        date: "2026-11-15",
+        readTime: "4 min read",
+        views: 1500,
+        excerpt: "Stop silent standby drain with five quick changes to scanning, background apps, refresh rate, brightness, and voice wake-up.",
+        image: "file_00000000dd70821182c54452faf5b77d.png",
+        featured: true,
+        pick: true,
+        takeaways: [
+          "Turn off Wi-Fi and Bluetooth background scanning to save standby drain.",
+          "Disable background app refresh for apps you rarely use.",
+          "Switch your display refresh rate from 120Hz to 60Hz for daily reading and browsing."
+        ],
+        content: "Stop Secret Battery Drain Today\n\nModern smartphones keep background scanning and tracking active by default. Turn off Wi-Fi and Bluetooth scanning, restrict background battery usage on heavy apps, drop refresh rate to 60Hz when reading, manage brightness manually, and disable always-on voice wake-up if unused."
+      },
+      {
+        slug: "how-to-turn-any-budget-android-phone-into-a-lag-free-gaming-beast-in-2026",
+        title: "How to Turn Any Budget Android Phone into a Lag-Free Gaming Beast in 2026",
+        category: "Hacks",
+        author: "Editorial Team",
+        date: "2026-11-14",
+        readTime: "5 min read",
+        views: 5000,
+        excerpt: "Unlock Developer Options, manage background processes, watch thermal throttling, and keep frame rates steady during gaming.",
+        image: "file_0000000060248211b7117579dbfcf950.png",
+        featured: false,
+        pick: true,
+        takeaways: [
+          "Limit background processes and keep animations snappy in Developer Options.",
+          "Heat causes thermal throttling and sudden FPS drops.",
+          "Avoid playing heavy games while fast charging."
+        ],
+        content: "Modern Mobile Gaming Realities\n\nKeep your phone cool, limit background apps while gaming, remove thick cases during long sessions, and avoid charging while playing heavy games for steadier performance."
+      },
+      {
+        slug: "flagship-showdown-best-camera-phone-2026",
+        title: "Flagship Showdown Review: The Best Camera Phone of 2026 Is Not the One You Think",
+        category: "Reviews",
+        author: "Editorial Team",
+        date: "2026-11-03",
+        readTime: "2 min read",
+        views: 24100,
+        excerpt: "Megapixels and big brand names do not decide the winner. Here is how to pick the camera phone that truly shoots better.",
+        image: "pexels-media-17162701.jpeg",
+        featured: false,
+        pick: true,
+        takeaways: [
+          "Consistency beats a single great shot",
+          "Video and low light reveal the real winner",
+          "Test the phone with your own photos before buying"
+        ],
+        content: "Spec sheets love big numbers, but the best camera phone is the one that gives you a good photo almost every time. Compare daylight, indoor, and night shots side by side."
+      }
+    ];
+  </script>
+
+  <!-- Load External Posts Data -->
+  <script src="posts.js?v=20261206"></script>
   <script>
     (function () {
       document.getElementById('year').textContent = new Date().getFullYear();
 
-      const allPosts = Array.isArray(window.POSTS) ? window.POSTS : [];
+      const hasExternalPosts = Array.isArray(window.POSTS) && window.POSTS.length > 0;
+      const allPosts = hasExternalPosts ? window.POSTS : (window.FALLBACK_POSTS || []);
       const feed = document.getElementById('postsFeed');
       const countEl = document.getElementById('postCount');
 
@@ -1252,4 +1316,4 @@
     })();
   </script>
 </body>
-  </html>
+</html>
