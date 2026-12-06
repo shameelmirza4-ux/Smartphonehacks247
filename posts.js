@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "slug": "7-hidden-android-speed-tweaks-for-faster-performance",
+  "title": "7 Hidden Android Speed Tweaks for Faster Everyday Performance ⚡",
+  "category": "Android",
+  "author": "Editorial Team",
+  "date": "2026-12-07",
+  "readTime": "4 min read",
+  "views": "185",
+  "excerpt": "Speed up slow menus, cut app lag, and free up working memory using built-in Android tweaks without heavy booster apps.",
+  "image": "file_00000000b39c82129c54eca4a8e304fb.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Set window and transition animation scales to 0.5x so menus open faster.",
+    "Clear cached data on lagging apps instead of wiping login sessions or app data.",
+    "Keep enough free storage space so your phone's system and multitasking stay smooth."
+  ],
+  "content": "## Make Your Android Feel Fast Again\n\nHas your phone started feeling sluggish when switching between apps, opening settings, or scrolling through feeds? Over time, built-up cache, heavy animations, and background clutter can slow down even a capable phone.\n\nHere are 7 practical tweaks you can apply to make everyday Android use noticeably snappier without installing fake speed-booster apps.\n\n### 1. Speed Up Window & Transition Animations\nLong screen animations make opening and closing apps feel slower than they actually are, especially on mid-range or older devices.\n* How to fix it: Enable Developer Options, then set Window animation scale, Transition animation scale, and Animator duration scale to 0.5x.\n\n### 2. Clear Cache on Lagging Apps\nTemporary cached files can get corrupted or bloated over time, causing specific apps to freeze, stutter, or take too long to load.\n* How to fix it: Go to Settings > Apps, pick the lagging app, open Storage & cache, and tap Clear cache (avoid Clear data unless you want a full reset).\n\n### 3. Restrict Background Processes on Heavy Apps\nApps that constantly run background tasks eat up memory and CPU cycles while you are trying to use other apps.\n* How to fix it: Open Settings > Apps, select apps you do not need running nonstop in the background, and restrict their background activity.\n\n### 4. Keep Free Storage Space Available\nWhen internal storage drops very low, the operating system has less room for temporary files and swap space, which slows down the whole interface.\n* How to fix it: Delete large unused downloads, duplicate media, or move heavy files to cloud or external storage so you have comfortable free space.\n\n### 5. Disable Unused Always-On Sensors & Scans\nBackground scanning for nearby devices and constant extra services keep system resources busy even when you are not actively using them.\n* How to fix it: Check Settings > Location > Location Services and turn off background scanning features you do not rely on.\n\n### 6. Restart Your Phone Regularly\nLeaving a phone running for weeks without a reboot lets temporary system processes and memory leaks pile up in the background.\n* How to fix it: Restart your device once every few days to clear active memory and refresh system services.\n\n### 7. Keep System & Core Apps Updated\nDevelopers regularly release stability and performance patches that fix memory leaks, UI lag, and compatibility bugs.\n* How to fix it: Check for system updates in Settings > System and update core apps periodically.\n\n### Conclusion\nA few quick adjustments to animations, app cache, and free storage can give your phone a much cleaner, faster feel every day without extra clutter!"
+  },
+  {
     "slug": "5-secret-battery-settings-to-turn-off-now",
     "title": "5 Secret Battery Settings You Need to Turn OFF Right Now 🔋",
     "category": "Battery",
