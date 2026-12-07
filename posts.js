@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "slug": "stop-running-out-of-storage-without-deleting-memories",
+  "title": "Stop Running Out of Storage Without Deleting Your Memories",
+  "category": "Storage",
+  "author": "Editorial Team",
+  "date": "2026-12-08",
+  "readTime": "4 min read",
+  "views": "240",
+  "excerpt": "Free up gigabytes of phone space by cleaning hidden media copies messaging downloads and offline files without deleting personal photos",
+  "image": "file_000000001c2c82088f087ea9564bd19e.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Clear duplicate media received inside chat apps before touching your main camera roll",
+    "Remove offline maps and downloaded streaming media that sit unused for months",
+    "Move heavy video recordings to external or cloud storage to keep space open"
+  ],
+  "content": "Reclaim Hidden Phone Space Fast\n\nNothing ruins a good moment faster than a storage full alert right when you try to open your camera or install an update Most people start deleting cherished photos in panic when the real space hogs are hiding somewhere else\n\nHere is a cleaner way to recover gigabytes of space while keeping your favorite memories safe\n\nAuto Downloaded Chat Media\nMessaging apps save every forwarded video voice note and image automatically even when you never open them again\nHow to fix it Open your chat app settings turn off automatic media download for mobile data and Wi Fi and clear old media folders\n\nOffline Maps and Saved Media\nDownloaded navigation regions music playlists and show episodes quietly occupy large chunks of internal memory\nHow to fix it Open your maps or media app check downloaded files and remove anything you no longer need offline\n\nLarge Video Files First\nA few minutes of high resolution video takes up far more space than hundreds of regular photos\nHow to fix it Open your file manager check large files or videos sort by size and back up big clips elsewhere\n\nUnused App Downloads and Installers\nOld browser downloads document exports and leftover setup files stay behind long after you finish using them\nHow to fix it Open your files app go to Downloads and delete old installers or unwanted files\n\nConclusion\nSmart cleanup starts with hidden downloads and heavy files so you can keep your real memories and keep your phone breathing easily"
+  },
+  {
   "slug": "7-hidden-android-speed-tweaks-for-faster-performance",
   "title": "7 Hidden Android Speed Tweaks for Faster Everyday Performance ⚡",
   "category": "Android",
