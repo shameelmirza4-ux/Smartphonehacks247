@@ -841,15 +841,13 @@
 
     <nav class="mobile-nav" id="mobileNav">
       <a href="#">Home</a>
-      <a href="#latest">All</a>
-      <a href="#latest">News</a>
-      <a href="#latest">Reviews</a>
-      <a href="#latest">Hacks</a>
-      <a href="#latest">Privacy</a>
-      <a href="#latest">Android</a>
-      <a href="#latest">Camera</a>
-      <a href="#latest">Storage</a>
-      <a href="#contact">Contact</a>
+      <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a>
+<a href="#latest" onclick="document.querySelector('.pill[data-cat=&quot;all&quot;]').click();">All</a>
+<a href="#youtube-channel">YouTube Channel</a>
+<a href="#privacy-policy">Privacy Policy</a>
+<a href="#terms-of-use">Terms of Use</a>
+<a href="#contact">Contact</a>
+
     </nav>
   </header>
 
@@ -886,14 +884,18 @@
       </div>
 
       <!-- Category Filter Pills -->
-      <div class="filter-pills" id="categoryPills">
-      <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a>
-      <a href="#latest" onclick="document.querySelector('.pill[data-cat=&quot;all&quot;]').click();">All</a>
-      <a href="#youtube-channel">YouTube Channel</a>
-      <a href="#privacy-policy">Privacy Policy</a>
-      <a href="#terms-of-use">Terms of Use</a>
-      <a href="#contact">Contact</a>
-      </div>
+<div class="filter-pills" id="categoryPills">
+  <button class="pill active" data-cat="all">All</button>
+  <button class="pill" data-cat="Reviews">Reviews</button>
+  <button class="pill" data-cat="Android">Android</button>
+  <button class="pill" data-cat="Tips & Hacks">Tips & Hacks</button>
+  <button class="pill" data-cat="Battery">Battery</button>
+  <button class="pill" data-cat="Camera">Camera</button>
+  <button class="pill" data-cat="News">News</button>
+  <button class="pill" data-cat="Storage">Storage</button>
+  <button class="pill" data-cat="Privacy">Privacy</button>
+</div>
+
 
       <!-- Latest Posts -->
       <section id="latest">
