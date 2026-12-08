@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "slug": "stop-hidden-background-apps-smart-suggestions-android",
+  "title": "Stop Hidden Background Apps Like Smart Suggestions From Draining Privacy and Battery",
+  "category": "Privacy",
+  "author": "Editorial Team",
+  "date": "2026-12-09",
+  "readTime": "4 min read",
+  "views": "210",
+  "excerpt": "Find hidden system apps like Smart Suggestions check background memory usage revoke permissions and turn off background data on Android",
+  "image": "file_0000000019bc821287deb94c684d0073.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Show system apps in Settings to spot hidden background tools such as Smart Suggestions",
+    "Set unwanted app permissions to Don't allow and switch off background mobile data usage",
+    "Disable or uninstall unnecessary background apps to save battery memory and personal privacy"
+  ],
+  "content": "Take Back Control of Hidden Background Apps on Android\n\nApps running quietly in the background can use memory consume mobile data and track habits even when you rarely or never open them\n\nHere is how to check and manage hidden apps like Smart Suggestions step by step\n\nShow System Apps and Search Smart\nHidden system apps are not shown by default so many users never notice them running in the background\nHow to fix it Open Settings then Apps tap the three dots or three lines in the top corner select Show system apps and search for Smart in the app list\n\nCheck Background Memory Usage\nSome apps stay active in the background and consume RAM over time without your active input\nHow to fix it If you use Developer options open Memory and Memory usage to see how much memory background processes are using or skip this step if you do not use Developer options\n\nReview and Revoke Permissions\nBuilt-in suggestion and assistant tools may hold broad permissions designed to learn preferences and usage habits\nHow to fix it Open Permissions inside the app settings go through each item one by one such as Calendar and set every permission to Don't allow\n\nTurn Off Background Data and Disable or Uninstall\nAllowing background data and unused permissions keeps apps active when your screen is off\nHow to fix it Open Mobile data and turn off Allow background data usage then tap Disable or Uninstall depending on your phone and turn on Remove permissions if app is unused\n\nConclusion\nChecking system apps tightening permissions and stopping unwanted background activity helps protect privacy and keeps your phone running cleaner"
+  },
+  {
   "slug": "stop-running-out-of-storage-without-deleting-memories",
   "title": "Stop Running Out of Storage Without Deleting Your Memories",
   "category": "Storage",
