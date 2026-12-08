@@ -843,8 +843,8 @@
 <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a>
 <a href="#latest" onclick="document.querySelector('.pill[data-cat=&quot;all&quot;]').click();">All</a>
 <a href="#youtube-channel">YouTube Channel</a>
-<a href="#privacy-policy">Privacy Policy</a>
-<a href="#terms-of-use">Terms of Use</a>
+<a href="#privacy-policy" onclick="event.preventDefault(); document.getElementById('privacyBtn').click();">Privacy Policy</a>
+<a href="#terms-of-use" onclick="event.preventDefault(); document.getElementById('termsBtn').click();">Terms of Use</a>
 <a href="#contact">Contact</a>
 
     </nav>
