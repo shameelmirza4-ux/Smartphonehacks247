@@ -1186,17 +1186,19 @@
 
       // Setup Popular Now
       const popularContainer = document.getElementById('popularNowList');
-      const popularPosts = [...allPosts].sort((a, b) => new Date(b.date) - new Date(a.date));
+      const popularPosts = [...allPosts].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 3);
 
       popularContainer.innerHTML = popularPosts.map((post, idx) => `
-        <div class="popular-item">
-          <span class="popular-num">${idx + 1}</span>
-          <div>
-            <h3>${post.title}</h3>
-            <div class="popular-meta">${post.category || 'Tech'} &bull; ${formatViews(post.views)}</div>
-          </div>
-        </div>
-      `).join('');
+  <div class="popular-item" style="display:flex; align-items:center; gap:12px;">
+    <span class="popular-num">${idx + 1}</span>
+    <img src="${post.image || 'pexels-media-17162701.jpeg'}" style="width:55px; height:55px; object-fit:cover; border-radius:8px; flex-shrink:0;">
+    <div>
+      <h3>${post.title}</h3>
+      <div class="popular-meta">${post.category || 'Tech'} &bull; ${formatViews(post.views)}</div>
+    </div>
+  </div>
+`).join('');
+
 
       popularContainer.querySelectorAll('.popular-item').forEach((el, idx) => {
         el.addEventListener('click', () => openArticle(popularPosts[idx]));
