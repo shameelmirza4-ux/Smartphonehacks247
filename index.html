@@ -1186,7 +1186,7 @@
 
       // Setup Popular Now
       const popularContainer = document.getElementById('popularNowList');
-      const popularPosts = [...allPosts].sort((a, b) => (Number(b.views) || 0) - (Number(a.views) || 0)).slice(0, 3);
+      const popularPosts = [...allPosts].sort((a, b) => new Date(b.date) - new Date(a.date));
 
       popularContainer.innerHTML = popularPosts.map((post, idx) => `
         <div class="popular-item">
