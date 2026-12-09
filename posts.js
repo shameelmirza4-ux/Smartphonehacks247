@@ -9,8 +9,8 @@ window.POSTS = [
   "readTime": "5 min read",
   "views": "310",
   "excerpt": "An honest daily-driver review of Samsung Galaxy A55 5G testing battery endurance low-light cameras gaming speed and essential optimization tweaks",
-  "image": "samsung-a55-review-cover.png",
-  "featured": false,
+  "image": "file_000000003bf0821298f54fd9c95dd610.png",
+  "featured": true,
   "pick": true,
   "takeaways": [
     "Premium glass and metal build with a bright 120Hz Super AMOLED display that stays clear outdoors",
