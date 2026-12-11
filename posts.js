@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "title": "6 Hidden Phone Camera Tricks That Instantly Fix Blurry Night Photos and Washed Out Skies",
+  "category": "Camera",
+  "author": "Editorial Team",
+  "date": "2026-12-11",
+  "readTime": "4 min read",
+  "views": "1,620",
+  "excerpt": "Master six hidden smartphone camera settings including focus lock exposure drop and Pro mode ISO tweaks to capture sharp DSLR style photos anywhere",
+  "image": "file_00000000bfe48211b8af7697081db418.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Locking focus on your main subject and dragging the exposure slider slightly down fixes bright blown out skies and adds rich contrast",
+    "Switching to Pro mode with low ISO between 100 and 400 removes grainy noise from low light and indoor night photos",
+    "Using the 3x3 grid lines optical zoom buttons and volume shutter eliminates crooked horizons and hand shake blur"
+  ],
+  "content": "6 Hidden Phone Camera Tricks That Instantly Fix Blurry Night Photos and Washed Out Skies\n\nModern smartphones carry powerful camera sensors yet default auto mode often over brightens shadows and softens fine details\n\nBy adjusting six built in camera settings you can capture crisp balanced photos that look like they came from a dedicated DSLR\n\n1 Lock Focus and Lower Exposure Before Shooting\nTap and hold your main subject on the screen until the AE AF Lock indicator appears then slide the brightness sun icon slightly downward\nThis simple move stops harsh sunlight and neon signs from washing out while giving your shot deeper colors and cleaner shadows\n\n2 Enable the 3x3 Grid and Level Guide\nOpen your camera settings and switch on Grid Lines along with the horizon level bar\nAligning your subject along the grid intersections instantly creates balanced composition while keeping buildings and landscapes completely straight\n\n3 Use Pro Mode and Lower ISO for Clean Night Shots\nAuto night mode frequently pushes ISO too high which fills dark areas with grainy digital noise\nOpen Pro mode set ISO between 100 and 400 and rest your elbows on a solid surface for two seconds to get sharp low light images\n\n4 Stick to Optical Buttons Instead of Pinch Zoom\nPinching the screen forces digital cropping that makes faces and textures look blurry\nAlways tap the dedicated 1x 2x or 3x lens icons on your screen or step closer to keep full native sensor clarity\n\n5 Switch to Full 50MP or RAW Mode in Daylight\nStandard 12MP auto photos apply heavy software smoothing that erases natural skin and landscape textures\nTurn on high resolution 50MP or RAW capture in bright outdoor light so every detail stays sharp when zooming or editing\n\n6 Trigger the Shutter with Volume Keys or a Two Second Timer\nTapping the glass screen often tilts the phone slightly at the exact moment of capture\nPress the physical volume button or use a two second self timer to guarantee zero motion blur\n\nVerdict\nYou do not need an expensive camera upgrade to take viral worthy photos because controlling exposure focus lock and clean framing unlocks pro level quality on any smartphone"
+  },
+  {
   "title": "Top 5 Hidden Smartphone Hacks & Secret Settings You Must Try in December 2026",
   "category": "News",
   "author": "Editorial Team",
