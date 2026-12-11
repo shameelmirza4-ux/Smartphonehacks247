@@ -4,7 +4,7 @@ window.POSTS = [
   "title": "6 Hidden Phone Camera Tricks That Instantly Fix Blurry Night Photos and Washed Out Skies",
   "category": "Camera",
   "author": "Editorial Team",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "readTime": "4 min read",
   "views": "1,620",
   "excerpt": "Master six hidden smartphone camera settings including focus lock exposure drop and Pro mode ISO tweaks to capture sharp DSLR style photos anywhere",
