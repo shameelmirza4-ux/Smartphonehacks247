@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "title": "7 Secret Smartphone Battery Settings That Double Your Screen On Time in December 2026",
+  "category": "Battery",
+  "author": "Editorial Team",
+  "date": "2026-12-13",
+  "readTime": "4 min read",
+  "views": "1,540",
+  "excerpt": "Stop your phone battery from draining fast with these seven hidden power settings screen refresh tweaks and background controls for all day battery life",
+  "image": "file_00000000963c820b93e9b6c4b05cb089.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Switching from 120Hz to adaptive refresh rate and lowering screen timeout saves up to 20 percent daily battery",
+    "Turning off always on display background scanning and unused 5G bands stops silent standby drain overnight",
+    "Enabling adaptive charging caps heat buildup and protects long term battery health across years of daily use"
+  ],
+  "content": "7 Secret Smartphone Battery Settings That Double Your Screen On Time in December 2026\n\nModern smartphones pack bright displays and constant background sync features that quietly drain your battery before evening even arrives\n\nBy changing seven built in power settings you can stretch your screen on time dramatically without carrying a power bank everywhere\n\n1 Switch High Refresh Rate to Standard or Adaptive Mode\nRunning your display locked at 120Hz or 144Hz consumes heavy graphics power even while reading static text\nOpen Display Settings and select Adaptive or Standard 60Hz refresh rate to save up to 20 percent battery every single day\n\n2 Disable Wi Fi and Bluetooth Background Scanning\nEven when Wi Fi and Bluetooth are turned off your phone keeps scanning nearby signals in the background\nOpen Location Settings tap Location Services and switch off Wi Fi scanning and Bluetooth scanning to stop silent standby drain\n\n3 Turn Off Always On Display or Set It to Tap to Show\nKeeping pixels lit on your lock screen all day and night slowly eats away at your charge\nGo to Lock Screen Settings and switch Always On Display to Tap to Show so the screen only wakes when you touch it\n\n4 Restrict Background Battery Usage for Social Apps\nSocial media and shopping apps constantly wake your processor to push tracking data and background alerts\nOpen App Battery Usage select heavy apps you rarely open and switch them to Restricted mode\n\n5 Switch 5G from Always On to 5G Auto or 4G LTE\nWhen 5G towers have weak indoor signal your modem boosts antenna power and heats up the phone\nOpen Mobile Network Settings and choose 5G Auto or LTE in low signal areas for cooler operation and longer battery life\n\n6 Enable True Black Dark Mode on OLED Screens\nOLED and AMOLED displays completely shut off individual pixels when showing pure black backgrounds\nTurn on system wide Dark Mode and choose a dark wallpaper to cut display power draw significantly\n\n7 Turn On Adaptive Battery and 80 Percent Charge Limit\nCharging to 100 percent every night generates heat that degrades battery chemistry faster over time\nEnable Adaptive Charging or Battery Protection in Battery Settings to keep your battery healthy and strong\n\nVerdict\nApply these seven simple power adjustments today and follow SmartphoneHacks247 for daily smartphone optimization guides and practical tech tips"
+  },
+  {
   "title": "6 Hidden Phone Camera Tricks That Instantly Fix Blurry Night Photos and Washed Out Skies",
   "category": "Camera",
   "author": "Editorial Team",
