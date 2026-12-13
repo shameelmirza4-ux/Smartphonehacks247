@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "title": "6 Hidden Phone Privacy Settings You Must Turn Off Immediately in December 2026",
+  "category": "Privacy",
+  "author": "Editorial Team",
+  "date": "2026-12-14",
+  "readTime": "4 min read",
+  "views": "1,710",
+  "excerpt": "Protect your personal data location history and microphone access by disabling six hidden smartphone tracking settings right now",
+  "image": "file_00000000e3bc8212bdde018b31bbb0ef.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Turning off ad personalization and usage diagnostics stops apps from building detailed behavioral profiles on your device",
+    "Disabling precise location and background microphone permissions prevents silent tracking when apps are closed",
+    "Hiding sensitive lock screen notifications keeps one time passwords and private messages safe from shoulder surfing"
+  ],
+  "content": "6 Hidden Phone Privacy Settings You Must Turn Off Immediately in December 2026\n\nModern smartphones come with dozens of convenience and analytics settings switched on by default that quietly share your location habits and app activity\n\nBy turning off six hidden privacy toggles in less than two minutes you can lock down your personal data without losing any daily features\n\n1 Turn Off Personalized Ad Tracking ID\nEvery smartphone assigns a unique advertising ID that tracks which websites you browse and which apps you open\nOpen Privacy Settings tap Ads and delete or reset your advertising ID to stop targeted ad profiling across apps\n\n2 Disable Precise Location for Non Navigation Apps\nWeather shopping and social media apps do not need your exact street address to function properly\nGo to Location Permissions select non essential apps and switch off Use Precise Location so they only see your approximate city area\n\n3 Stop Sending Usage and Diagnostic Data\nPhones continuously upload crash logs battery reports and app usage statistics to manufacturer servers in the background\nOpen Privacy Controls tap Usage and Diagnostics and toggle it off to save both privacy and mobile data\n\n4 Restrict Background Microphone and Camera Access\nMany social and gaming apps request full microphone and camera access even when you are not actively recording\nOpen Permission Manager review Microphone and Camera lists and change unnecessary apps to Ask Every Time\n\n5 Hide Sensitive Content on Your Lock Screen\nAnyone glancing at your phone desk can read incoming bank codes and private chat previews without unlocking your screen\nGo to Notifications Settings and select Hide Sensitive Content When Locked to keep messages private\n\n6 Turn Off Enhanced Autofill and Clipboard History Sync\nCloud clipboard syncing can store copied passwords and card details across connected devices automatically\nOpen Keyboard and Input Settings and disable cloud clipboard sync for stronger account security\n\nVerdict\nTake two minutes today to switch off these tracking settings and follow SmartphoneHacks247 for daily smartphone security guides and practical tech tricks"
+  },
+  {
   "title": "7 Secret Smartphone Battery Settings That Double Your Screen On Time in December 2026",
   "category": "Battery",
   "author": "Editorial Team",
