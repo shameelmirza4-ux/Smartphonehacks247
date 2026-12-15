@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
   {
+  "title": "7 Mind Blowing Smartphone Hacks You Never Knew Your Phone Could Do in December 2026",
+  "category": "Hacks",
+  "author": "Editorial Team",
+  "date": "2026-12-16",
+  "readTime": "4 min read",
+  "views": "2,150",
+  "excerpt": "Unlock seven secret built in smartphone tricks from instant text extraction and back tap shortcuts to hidden sound boosters",
+  "image": "file_00000000d224820b8e5241fabade3366.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Enabling back tap or side button double press launches your flashlight camera or favorite app in half a second",
+    "Using built in live caption and camera text scanner lets you copy notes from any image or video offline",
+    "Activating split screen gestures and one handed mode makes multitasking on large screens effortless"
+  ],
+  "content": "7 Mind Blowing Smartphone Hacks You Never Knew Your Phone Could Do in December 2026\n\nModern smartphones hide dozens of clever shortcuts beneath the surface that make everyday tasks faster and way more fun\n\nHere are seven mind blowing built in phone hacks you can activate right now without installing extra apps\n\n1 Turn the Back of Your Phone Into a Secret Action Button\nBoth iPhone and modern Android devices allow you to trigger actions simply by double tapping the back glass\nOpen Accessibility or Gesture Settings and set Double Back Tap to launch your camera screenshot or flashlight instantly\n\n2 Copy Real World Text Straight Through Your Camera\nTyping long Wi Fi passwords or notes from a book page manually wastes time\nPoint your default camera at any printed text tap the live text icon on screen and copy or translate it in one tap\n\n3 Boost Earphone and Speaker Clarity With Sound Adaptation\nBuilt in audio tuning tools adjust frequencies specifically for your ears and headphones\nOpen Sound and Vibration Settings tap Sound Quality and Effects and enable Adaptive Sound for richer louder audio\n\n4 Run Two Apps Side by Side With One Swipe\nWatching a tutorial while taking notes becomes effortless when you unlock split screen multitasking\nOpen your Recent Apps view tap the app icon at the top and select Split Screen to run two apps together\n\n5 Use Your Charging Port to Connect a USB Drive or Mouse\nYour smartphone supports full USB OTG accessories right out of the box\nPlug in a USB flash drive card reader or wireless mouse adapter to transfer large files or control a cracked screen\n\n6 Turn On Live Captions for Any Video or Voice Note\nWatching videos in a noisy room or quiet library is easy with offline real time subtitles\nPress your volume button and tap the Live Caption icon underneath the volume slider for instant on screen subtitles\n\n7 Trigger Instant One Handed Mode With a Downward Swipe\nReaching the top corners of tall smartphone displays with one thumb can be tricky\nEnable One Handed Mode in Gesture Settings and swipe down on the bottom navigation bar to bring the whole screen within reach\n\nVerdict\nTry these seven hidden smartphone tricks today and keep following SmartphoneHacks247 for daily tech hacks and smart mobile guides"
+  },
+  {
   "title": "6 Hidden Phone Storage Cleaners That Free Up 15GB Instantly Without Deleting Photos",
   "category": "Storage",
   "author": "Editorial Team",
