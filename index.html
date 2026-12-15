@@ -1358,8 +1358,49 @@
       });
       document.getElementById('termsBtn').addEventListener('click', () => {
         document.getElementById('termsModal').classList.add('open');
-      });
+            });
       document.getElementById('closePrivacy').addEventListener('click', () => {
         document.getElementById('privacyModal').classList.remove('open');
       });
-     
+      document.getElementById('closeTerms').addEventListener('click', () => {
+        document.getElementById('termsModal').classList.remove('open');
+      });
+
+      // Close modals when clicking outside box
+      document.querySelectorAll('.modal-overlay').forEach(overlay => {
+        overlay.addEventListener('click', (e) => {
+          if (e.target === overlay) overlay.classList.remove('open');
+        });
+      });
+    })();
+    function getPostShareUrl(post, index) {
+  const baseUrl = window.location.origin + window.location.pathname;
+  const slug = (post.slug || post.title || `post-${index + 1}`)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return `${baseUrl}?post=${encodeURIComponent(slug)}`;
+}
+
+async function sharePost(title, url, event) {
+  event.stopPropagation();
+  event.preventDefault();
+
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: title,
+        text: `${title} — SmartphoneHacks247`,
+        url: url
+      });
+    } catch (err) {
+      // User cancelled share sheet
+    }
+  } else if (navigator.clipboard) {
+    await navigator.clipboard.writeText(url);
+    alert("Post link copied!");
+  }
+}
+  </script>
+</body>
+</html>
