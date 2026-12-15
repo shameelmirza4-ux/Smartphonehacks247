@@ -1240,40 +1240,129 @@
       });
 
       // Render Latest Posts Feed
-      function renderPosts(postsList) {
-        if (!feed) return;
-        if (!postsList || postsList.length === 0) {
-          feed.innerHTML = '<p style="color:var(--muted); grid-column:1/-1;">No articles found matching your search.</p>';
-          if (countEl) countEl.textContent = 'Showing 0 posts';
-          return;
-        }
+      function renderPosts(
+  postsList
+) {
+  const feed = document.getElementById(
+    "post-feed"
+  );
+  if (!feed) return;
+  if (!postsList || postsList.length === 0) {
+    feed.innerHTML =
+      '<p style="color:var(--text); text-align:center; padding:2rem;">Showing 0 posts</p>';
+    return;
+  }
 
-        feed.innerHTML = postsList.map((post, index) => `
-          <article class="post-card" data-index="${index}">
-            <img src="${post.image || 'pexels-media-1028674.jpeg'}" onerror="this.src='pexels-media-1028674.jpeg'" class="thumb" alt="${post.title}" />
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="card-cat">${post.category || 'TECH'}</span>
-                <span class="date">${post.date || '2026'}</span>
-              </div>
-              <h3>${post.title}</h3>
-              <p>${post.excerpt || ''}</p>
-              <div class="author">By ${post.author || 'Editorial Team'}</div>
-            </div>
-          </article>
-        `).join('');
+  feed.innerHTML = postsList
+    .map((post, idx) => {
+      const baseUrl = window.location.origin + window.location.pathname;
+      const slug = (post.slug || post.title || `post-${idx + 1}`)
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+      const shareUrl = `${baseUrl}?post=${encodeURIComponent(slug)}`;
+      const safeTitle = (post.title || "").replace(/"/g, "&quot;");
 
-        feed.querySelectorAll('.post-card').forEach((card, index) => {
-          card.addEventListener('click', () => openArticle(postsList[index]));
-        });
+      return `
+      <article class="post-card" data-index="${idx}">
+        <img src="${
+          post.image
+        }" loading="lazy" alt="${safeTitle}" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--surface-2);">
+        <div class="card-body" style="padding: 20px; display: flex; flex-direction: column; flex: 1;">
+          <div class="card-meta-top" style="display: flex; align-items: center; gap: 6px; margin-bottom: 8px;">
+            <span class="card-cat" style="font-weight: 800; color: var(--primary); text-transform: uppercase;">
+              ${post.category || "Tech"}
+            </span>
+            <span style="color: var(--muted); font-size: 0.85rem;">${
+              post.date || "2026-12-15"
+            }</span>
+          </div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text); margin-bottom: 8px;">
+            ${post.title}
+          </h3>
+          <p style="color: var(--text); font-size: 0.95rem; margin-bottom: 12px; line-height: 1.5;">
+            ${post.excerpt || post.content.substring(0, 100) + "..."}
+          </p>
+          <div class="card-meta" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+            <span style="color: var(--muted); font-size: 0.85rem;">By ${
+              post.author || "Editorial Team"
+            }</span>
+            <button
+              type="button"
+              class="post-share-btn"
+              aria-label="Share post"
+              style="display: inline-flex; align-items: center; gap: 6px; background: transparent; border: none; color: var(--text); font-size: 0.85rem; font-weight: 600; cursor: pointer; padding: 6px 8px; border-radius: 8px;"
+              onclick="sharePost(&quot;${safeTitle}&quot;, &quot;${shareUrl}&quot;, event)"
+            >
+              <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2;">
+                <path d="M15 17l5-5-5-5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20 12H9a5 5 0 0 0-5 5v2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Share</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    `;
+    })
+    .join("");
 
-        if (countEl) {
-          countEl.textContent = `Showing ${postsList.length} post${postsList.length === 1 ? '' : 's'}`;
-        }
+  feed.querySelectorAll(".post-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      const idx = card.getAttribute("data-index");
+      if (typeof openPost === "function") {
+        openPost(postsList[idx]);
       }
+    });
+  });
+}
 
-      renderPosts(allPosts);
+function getPostShareUrl(post, index) {
+  const baseUrl = window.location.origin + window.location.pathname;
+  const slug = (post.slug || post.title || `post-${index + 1}`)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return `${baseUrl}?post=${encodeURIComponent(slug)}`;
+}
 
+async function sharePost(title, url, event) {
+  event.stopPropagation();
+  event.preventDefault();
+
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: title,
+        text: `${title} — SmartphoneHacks247`,
+        url: url,
+      });
+    } catch (err) {
+      // User cancelled share sheet
+    }
+  } else if (navigator.clipboard) {
+    await navigator.clipboard.writeText(url);
+    alert("Post link copied!");
+  }
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const sharedSlug = params.get("post");
+  if (!sharedSlug || typeof posts === "undefined") return;
+
+  const matchedPost = posts.find((post, idx) => {
+    const postSlug = (post.slug || post.title || `post-${idx + 1}`)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+    return postSlug === sharedSlug;
+  });
+
+  if (matchedPost && typeof openPost === "function") {
+    openPost(matchedPost);
+  }
+});
       // Search Filter
       const searchInput = document.getElementById('searchInput');
       searchInput.addEventListener('input', (e) => {
