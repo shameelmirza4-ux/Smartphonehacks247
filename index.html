@@ -1259,21 +1259,7 @@
               <h3>${post.title}</h3>
               <p>${post.excerpt || ''}</p>
               <div class="author">By ${post.author || 'Editorial Team'}</div>
-              const shareUrl = getPostShareUrl(post, index);
-              const safeTitle = post.title.replace(/"/g, "&quot;");
-              <button
-  type="button"
-  class="post-share-btn"
-  aria-label="Share post"
-  onclick="sharePost(&quot;${safeTitle}&quot;, &quot;${shareUrl}&quot;, event)"
->
-  <svg viewBox="0 0 24 24">
-    <path d="M15 17l5-5-5-5" />
-    <path d="M20 12H9a5 5 0 0 0-5 5v2" />
-  </svg>
-  <span>Share</span>
-</button>
-   </div>
+            </div>
           </article>
         `).join('');
 
@@ -1358,7 +1344,7 @@
       });
       document.getElementById('termsBtn').addEventListener('click', () => {
         document.getElementById('termsModal').classList.add('open');
-            });
+      });
       document.getElementById('closePrivacy').addEventListener('click', () => {
         document.getElementById('privacyModal').classList.remove('open');
       });
@@ -1373,34 +1359,6 @@
         });
       });
     })();
-    function getPostShareUrl(post, index) {
-  const baseUrl = window.location.origin + window.location.pathname;
-  const slug = (post.slug || post.title || `post-${index + 1}`)
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-  return `${baseUrl}?post=${encodeURIComponent(slug)}`;
-}
-
-async function sharePost(title, url, event) {
-  event.stopPropagation();
-  event.preventDefault();
-
-  if (navigator.share) {
-    try {
-      await navigator.share({
-        title: title,
-        text: `${title} — SmartphoneHacks247`,
-        url: url
-      });
-    } catch (err) {
-      // User cancelled share sheet
-    }
-  } else if (navigator.clipboard) {
-    await navigator.clipboard.writeText(url);
-    alert("Post link copied!");
-  }
-}
 </script>
 </body>
 </html>
