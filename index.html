@@ -1401,6 +1401,24 @@ async function sharePost(title, url, event) {
     alert("Post link copied!");
   }
 }
+    window.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const sharedSlug = params.get("post");
+  if (!sharedSlug || typeof posts === "undefined") return;
+
+  const matchedPost = posts.find((post, idx) => {
+    const postSlug = (post.slug || post.title || `post-${idx + 1}`)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+    return postSlug === sharedSlug;
+  });
+
+  if (matchedPost && typeof openPost === "function") {
+    openPost(matchedPost);
+  }
+});
+    
   </script>
 </body>
 </html>
