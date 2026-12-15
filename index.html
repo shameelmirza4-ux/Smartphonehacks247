@@ -1259,7 +1259,21 @@
               <h3>${post.title}</h3>
               <p>${post.excerpt || ''}</p>
               <div class="author">By ${post.author || 'Editorial Team'}</div>
-            </div>
+              const shareUrl = getPostShareUrl(post, index);
+              const safeTitle = post.title.replace(/"/g, "&quot;");
+              <button
+  type="button"
+  class="post-share-btn"
+  aria-label="Share post"
+  onclick="sharePost(&quot;${safeTitle}&quot;, &quot;${shareUrl}&quot;, event)"
+>
+  <svg viewBox="0 0 24 24">
+    <path d="M15 17l5-5-5-5" />
+    <path d="M20 12H9a5 5 0 0 0-5 5v2" />
+  </svg>
+  <span>Share</span>
+</button>
+   </div>
           </article>
         `).join('');
 
