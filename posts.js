@@ -1,5 +1,23 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
+    {
+  "title": "6 Hidden Android Features You Should Turn On Right Now in December 2026",
+  "category": "Android",
+  "author": "Editorial Team",
+  "date": "2026-12-17",
+  "readTime": "4 min read",
+  "views": "2,940",
+  "excerpt": "Discover hidden Android controls from screen pinning and quick tile customization to notification history and predictive back gestures",
+  "image": "file_000000001958820badb75bde023ff30c.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Enabling Notification History lets you recover accidentally dismissed alerts and deleted messages in one tap",
+    "Turning on Screen Pinning keeps someone locked to a single app when you hand over your phone",
+    "Customizing Quick Settings tiles puts your most used system toggles right at your fingertips"
+  ],
+  "content": "6 Hidden Android Features You Should Turn On Right Now in December 2026\n\nAndroid packs powerful system controls that often stay buried inside settings menus until you know where to look\n\nHere are six useful Android features you can turn on right now to save time and boost control\n\n1 Turn On Notification History to Recover Missed Alerts\nSwiping away an important alert by mistake happens all the time\nOpen Settings tap Notifications then Notification history and toggle it on to view recent alerts anytime\n\n2 Lock Someone to One App With Screen Pinning\nHanding your unlocked phone to a friend or child can lead to accidental taps in other apps\nOpen Settings search for Screen pinning turn it on then open Recent Apps tap the app icon and select Pin\n\n3 Clean Up Your Quick Settings Panel\nDefault quick toggles often waste space on features you rarely touch\nSwipe down twice from the top of your screen tap the pencil or edit icon and drag your essential controls to the top\n\n4 Enable Predictive Back Gesture Preview\nSeeing where a back swipe will take you before releasing your finger prevents accidental exits\nOpen Settings then System then Gestures or Developer options and turn on Predictive back animations where supported\n\n5 Use Quick Tap or Gesture Shortcuts for Fast Actions\nLaunch your wallet camera or assistant without hunting through app icons\nOpen Settings then System then Gestures and configure your available shortcut gestures to match your daily routine\n\n6 Check Private Space or App Lock Controls\nKeeping sensitive apps and files separate adds an extra layer of privacy on shared or everyday devices\nOpen Settings search for Private Space or App lock and set up a dedicated protected area for personal items\n\nVerdict\nTurn on these six hidden Android features today and keep following SmartphoneHacks247 for daily tech hacks and smart mobile guides"
+  },
   {
   "title": "7 Mind Blowing Smartphone Hacks You Never Knew Your Phone Could Do in December 2026",
   "category": "Hacks",
