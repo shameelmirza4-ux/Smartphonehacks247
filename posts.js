@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "title": "5 Essential Smartphone Privacy Checks to Run Before Year End 2026",
+  "category": "Privacy",
+  "author": "Editorial Team",
+  "date": "2026-12-18",
+  "readTime": "4 min read",
+  "views": "2,180",
+  "excerpt": "Audit app permissions, clipboard access, ad personalization, and background location toggles to keep your phone locked down",
+  "image": "file_0000000072508211af28feae3a4a0d6f.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Revoking unused microphone and camera permissions stops silent background access",
+    "Checking recent permission activity reveals apps abusing location or storage",
+    "Disabling ad ID tracking reduces cross-app profiling without breaking core features"
+  ],
+  "content": "5 Essential Smartphone Privacy Checks to Run Before Year End 2026\n\nApps quietly collect more data over time as you install updates and grant quick prompts\n\nRun these five privacy checks to tighten control on your daily phone\n\n1 Review Camera Microphone and Location Permissions\nOpen Settings then Privacy or Apps then Permission manager and remove access from apps that do not need it\n\n2 Check Permission Activity Logs\nLook at which apps accessed sensitive sensors in the last 24 hours and switch rarely used ones to Ask every time\n\n3 Turn Off Sensitive Lock Screen Notifications\nHide message previews on the lock screen so passersby cannot read OTPs or private chats\n\n4 Reset or Limit Advertising ID\nOpen Google or privacy settings under Ads and limit personalized ad tracking where available\n\n5 Audit Browser Site Settings\nClear old site permissions for notifications and camera access in your mobile browser\n\nVerdict\nA quick privacy tune-up takes two minutes and keeps SmartphoneHacks247 readers ahead of everyday tracking"
+},
+    {
   "title": "6 Hidden Android Features You Should Turn On Right Now in December 2026",
   "category": "Android",
   "author": "Editorial Team",
