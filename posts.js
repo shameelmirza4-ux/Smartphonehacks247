@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "title": "Mid-Range Smartphone Buying Checklist: What Actually Matters in December 2026",
+  "category": "Reviews",
+  "author": "Editorial Team",
+  "date": "2026-12-21",
+  "readTime": "5 min read",
+  "views": "2,670",
+  "excerpt": "Compare display readability, sustained thermals, update promises, and real camera consistency before buying a mid-range phone",
+  "image": "file_0000000036988208a12d9800cb530c4b.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Sustained performance under heat matters more than peak benchmark spikes",
+    "Consistent main-camera color beats extra low-resolution macro lenses",
+    "Clear OS and security update windows protect resale value"
+  ],
+  "content": "Mid-Range Smartphone Buying Checklist: What Actually Matters in December 2026\n\nSpec sheets often highlight flashy numbers while overlooking everyday reliability\n\nUse this checklist to judge mid-range phones like a reviewer\n\n1 Sustained Performance and Thermals\nCheck how the phone handles 4K video recording and gaming after ten minutes\n\n2 Outdoor Screen Brightness and PWM Comfort\nTest readability in direct sun and check comfort during night scrolling\n\n3 Main Sensor Consistency\nFocus on daylight dynamic range, skin tones, and stabilization rather than extra lenses\n\n4 Charging Speed Plus Battery Health\nFast charging helps, but steady endurance across a full day is still king\n\n5 Software Support Longevity\nVerify promised security patches so the phone stays safe beyond year one\n\nVerdict\nBuy for daily consistency first, and follow SmartphoneHacks247 for practical reviews"
+    },
+    {
   "title": "Mobile Tech Briefing: App Store Security Rules and Faster Update Cycles in Late 2026",
   "category": "News",
   "author": "Editorial Team",
