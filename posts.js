@@ -1,6 +1,24 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "title": "7 Mobile Camera Settings That Sharpen Low Light Shots Without Extra Apps",
+  "category": "Camera",
+  "author": "Editorial Team",
+  "date": "2026-12-19",
+  "readTime": "4 min read",
+  "views": "2,410",
+  "excerpt": "Fix blurry night photos using grid alignment, exposure locks, RAW capture, and cleaner lens habits on your phone",
+  "image": "file_00000000743082119c92793bb24469a4.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Wiping the camera lens before shooting removes haze that ruins night highlights",
+    "Locking focus and lowering exposure slightly prevents blown-out streetlights",
+    "Using steady two-hand bracing improves shutter sharpness more than digital zoom"
+  ],
+  "content": "7 Mobile Camera Settings That Sharpen Low Light Shots Without Extra Apps\n\nGrainy indoor photos usually come from motion blur and lens smudges rather than a weak sensor\n\nAdjust these camera habits to get cleaner night shots\n\n1 Clean the Glass Before Every Shot\nPocket lint and fingerprints scatter light around lamps and signs\n\n2 Turn On Grid Lines and Level\nStraight horizons keep architectural and street shots looking intentional\n\n3 Tap to Focus and Slide Exposure Down\nReducing exposure slightly preserves highlight detail in neon signs and faces\n\n4 Avoid Pinch Zoom in Dim Light\nStep closer when safe or crop later instead of relying on heavy digital zoom\n\n5 Use Night Mode With a Two-Second Hold\nKeep elbows tucked in so multi-frame stacking stays aligned\n\n6 Disable Auto HDR Only When Needed\nTest standard vs HDR on high-contrast scenes to avoid artificial halos\n\n7 Enable RAW or Pro Mode for Key Shots\nSave uncompressed files when you plan to edit shadows later\n\nVerdict\nBetter lighting discipline turns everyday phone cameras into reliable tools on SmartphoneHacks247"
+    },
+    {
   "title": "5 Essential Smartphone Privacy Checks to Run Before Year End 2026",
   "category": "Privacy",
   "author": "Editorial Team",
