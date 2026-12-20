@@ -1210,17 +1210,6 @@
         } else {
           takeawaysBox.style.display = 'none';
         }
-        const contentEl = document.getElementById('modalArtContent');
-let cardBox = document.getElementById('modalAffiliateCard');
-if (contentEl && !cardBox) {
-  cardBox = document.createElement('div');
-  cardBox.id = 'modalAffiliateCard';
-  contentEl.insertAdjacentElement('afterend', cardBox);
-}
-if (cardBox) {
-  cardBox.innerHTML = (window.AFFILIATE_CARDS && window.AFFILIATE_CARDS[post.slug]) || '';
-}
-
 
         document.getElementById('articleModal').classList.add('open');
       }
