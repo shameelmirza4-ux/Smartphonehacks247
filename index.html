@@ -1175,7 +1175,7 @@
 
   <!-- Load External Posts Data -->
   <script src="posts.js?v=20261206"></script>
-
+  <script>
     (function () {
       document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -1201,7 +1201,7 @@
         document.getElementById('modalArtReadTime').textContent = post.readTime || '3 min read';
         document.getElementById('modalArtContent').textContent = post.content || post.excerpt || 'Full article content coming soon.';
 
-        const takeawaysBox = document.getElementById('modalTakeawaysBox');
+                const takeawaysBox = document.getElementById('modalTakeawaysBox');
         const takeawaysList = document.getElementById('modalTakeawaysList');
         if (Array.isArray(post.takeaways) && post.takeaways.length > 0) {
           takeawaysList.innerHTML = post.takeaways.map(item => `<li>${item}</li>`).join('');
