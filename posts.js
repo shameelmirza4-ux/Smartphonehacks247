@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "slug": "5-charging-habits-that-are-quietly-killing-your-phone-battery-in-late-2026",
+  "title": "5 Charging Habits That Are Quietly Killing Your Phone Battery in Late 2026",
+  "category": "Battery",
+  "author": "Editorial Team",
+  "date": "2026-Dec-22",
+  "readTime": "4 min read",
+  "views": "1,620",
+  "excerpt": "Fix five everyday charging mistakes that trap heat, stress lithium-ion cells, and quietly shrink your daily screen-on time",
+  "image": "file_00000000a508820b9b8b59bebf60c736.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Heat during charging degrades lithium-ion cells faster than high wattage alone",
+    "Keeping your phone pinned at 100% overnight accelerates long-term capacity loss",
+    "Uncertified cables can trigger unstable voltage and slower charge cycles"
+  ],
+  "content": "5 Charging Habits That Are Quietly Killing Your Phone Battery in Late 2026\n\nModern phones charge faster than ever, yet poor daily habits still cut battery lifespan in half\n\nDrop these five charging mistakes to keep your battery healthy for years\n\n1 Charging Under a Pillow or Direct Sun\nTrapped heat forces the battery to work harder while absorbing power. Always place your phone on a hard, cool surface while plugged in\n\n2 Leaving Heavy Cases On During Fast Charging\nThick silicone or leather cases trap heat during 45W to 100W charging sessions. Pull the case off if the back feels noticeably warm\n\n3 Draining Your Phone to 0% Every Night\nDeep discharges stress lithium-ion chemistry. Plug in when you hit 15% to 20% and unplug around 80% to 85% for daily use\n\n4 Gaming While Plugged Into a Fast Charger\nRunning heavy 3D games and fast charging at the same time creates double heat spikes. Wait until charging finishes or switch to a slower brick\n\n5 Using Cheap Uncertified Chargers\nLow-quality adapters skip proper voltage regulation and safety chips. Stick to the original charger or a certified USB-PD adapter\n\nVerdict\nCooler, gentler charging habits today easily add an extra year of reliable screen-on time. Follow SmartphoneHacks247 for practical battery tips"
+   },
+    {
   "slug": "mid-range-smartphone-buying-checklist-what-actually-matters-in-december-2026",
   "title": "Mid-Range Smartphone Buying Checklist: What Actually Matters in December 2026",
   "category": "Reviews",
