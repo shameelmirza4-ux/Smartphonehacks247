@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "slug": "6-hidden-phone-privacy-toggles-to-turn-off-before-2027",
+  "title": "6 Hidden Phone Privacy Toggles to Turn Off Before 2027",
+  "category": "Privacy",
+  "author": "Editorial Team",
+  "date": "2026-12-24",
+  "readTime": "4 min read",
+  "views": "1,490",
+  "excerpt": "Lock down your smartphone in minutes by disabling six buried tracking, ad-ID, and background permission toggles before the new year",
+  "image": "copilot_image_1798129699999.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Default ad personalization and usage diagnostics quietly build profiles from your daily app habits",
+    "Apps rarely need precise location or microphone access while running in the background",
+    "A five-minute privacy audit before 2027 cuts unwanted tracking without breaking core features"
+  ],
+  "content": "6 Hidden Phone Privacy Toggles to Turn Off Before 2027\n\nModern smartphones ship with dozens of convenience toggles that quietly share more data than you expect\n\nTurn off these six hidden privacy settings to lock down your phone before the new year\n\n1 Personalized Ad Tracking and Advertising ID\nReset or delete your advertising ID inside privacy settings so third-party apps cannot stitch your activity together across platforms\n\n2 Wi-Fi and Bluetooth Background Scanning\nEven when toggled off, phones scan nearby networks for location accuracy. Disable background scanning to stop silent location pinging and save battery\n\n3 Diagnostic and Usage Data Sharing\nAutomatic crash reports and analytics send device usage summaries back to manufacturers. Turn off optional diagnostics to keep telemetry minimal\n\n4 Precise Location for Non-Navigation Apps\nWeather, shopping, and social apps do not need your exact street address. Switch them to approximate location or only while using the app\n\n5 Always-On Clipboard Access Alerts\nEnable clipboard access notifications so you instantly spot if a background app tries to read copied passwords or bank details\n\n6 Unused Microphone and Camera Permissions\nOpen your permission manager and revoke camera or mic access for any app you have not opened in the past 30 days\n\nVerdict\nA quick year-end privacy cleanup takes under five minutes and keeps your personal data yours. Follow SmartphoneHacks247 for practical privacy guides"
+  },
+    {
   "slug": "7-hidden-app-caches-eating-up-10gb-of-your-phone-storage-in-december-2026",
   "title": "7 Hidden App Caches Eating Up 10GB+ of Your Phone Storage in December 2026",
   "category": "Storage",
