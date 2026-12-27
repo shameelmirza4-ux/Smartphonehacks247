@@ -22,7 +22,7 @@ window.POSTS = [
     {
   "slug": "7-hidden-android-settings-to-turn-off-before-2027-for-speed-and-privacy",
   "title": "7 Hidden Android Settings to Turn Off Before 2027 for Better Speed & Privacy",
-  "category": "Android Tips",
+  "category": "Android",
   "author": "Editorial Team",
   "date": "2026-12-26",
   "readTime": "4 min read",
