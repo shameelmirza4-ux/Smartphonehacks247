@@ -2,8 +2,8 @@ name: Run Auto Post
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Rozana aadhi raat ko
-  workflow_dispatch: # Aam tor par test karne ke liye
+    - cron: '0 0 * * *' # Every day at midnight
+  workflow_dispatch: # To run manually for testing
 
 jobs:
   run-script:
