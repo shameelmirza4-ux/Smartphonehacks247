@@ -30,7 +30,7 @@ def generate_post_with_gemini(topic: str) -> dict:
 
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
-        f"gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+        f"gemini-3.5-flash-lite:generateContent?key={GEMINI_API_KEY}"
     )
     prompt = (
         f"Write a short, helpful tech blog post about: {topic}. "
