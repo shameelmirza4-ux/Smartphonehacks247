@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "slug": "7-safe-ways-to-free-up-phone-storage-without-deleting-photos",
+  "title": "7 Safe Ways to Free Up Phone Storage Without Deleting Photos",
+  "category": "Storage",
+  "author": "Editorial Team",
+  "date": "2027-01-01",
+  "readTime": "4 min read",
+  "views": "1,620",
+  "excerpt": "Start 2027 with a clean phone by clearing hidden app cache, duplicate videos, and forgotten downloads without losing your important memories",
+  "image": "file_000000006ea4920ba9ca82d432a7ccc6.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Chat apps like WhatsApp and Telegram quietly store gigabytes of forwarded videos",
+    "Clearing app cache removes temporary junk without logging you out or deleting chats",
+    "Checking your Downloads folder and Trash bin often recovers space in under two minutes"
+  ],
+  "content": "7 Safe Ways to Free Up Phone Storage Without Deleting Photos\n\nGetting a Storage Almost Full warning right at the start of the year is frustrating—especially when you do not want to delete your favorite photos\n\nHere are 7 safe ways to clear gigabytes of space in minutes while keeping your memories intact\n\n1 Clear Forwarded Media in Chat Apps\nOpen WhatsApp or Telegram storage management and sort by files larger than 5 MB. Deleting old forwarded memes and duplicate video clips frees huge space safely\n\n2 Empty Your Gallery and Files Trash\nDeleted photos and videos usually stay on your phone for 30 days inside the Trash or Recently Deleted folder. Emptying it releases that storage immediately\n\n3 Clear Cache on Heavy Video and Social Apps\nGo to Settings, open Storage, tap Apps, and clear cache on apps like TikTok, Instagram, YouTube, and Chrome. This clears temporary files without removing your account\n\n4 Review Your Downloads Folder\nOld PDFs, APK installers, zip files, and screenshots pile up silently. Sort your Downloads folder by size and remove files you no longer need\n\n5 Remove Offline Movies and Playlists\nStreaming apps keep downloaded episodes and music cached locally. Remove watched series and old playlists to reclaim several gigabytes right away\n\n6 Delete Burst Shots and Screen Recordings\nScreen recordings and long 4K test clips take up far more room than regular photos. Keep only the best clip and remove the extras\n\n7 Uninstall Unused Apps\nApps you have not opened in three months still take up storage and background data. Uninstall them—you can always download them again in seconds if needed\n\nVerdict\nYou do not need to sacrifice precious photos to keep your phone running smoothly in 2027. A five-minute cleanup gives your device plenty of breathing room. Follow SmartphoneHacks247 for daily practical guides"
+    },
+    {
   "slug": "biggest-smartphone-trends-shaping-2027-what-to-expect-next",
   "title": "Biggest Smartphone Trends Shaping 2027: What to Expect Next",
   "category": "News",
