@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "slug": "7-smartphone-camera-tricks-for-sharper-photos-in-any-light",
+  "title": "7 Smartphone Camera Tricks for Sharper Photos in Any Light",
+  "category": "Camera",
+  "author": "Editorial Team",
+  "date": "2026-12-30",
+  "readTime": "4 min read",
+  "views": "2,510",
+  "excerpt": "Easy smartphone camera settings and framing habits that instantly fix blurry shots, harsh highlights, and grainy night photos",
+  "image": "file_0000000010c8920bacf436d824bfda45.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Wiping the camera lens before shooting removes haze and lens flare better than any filter",
+    "Lowering exposure slightly stops bright skies and lamps from blowing out your photo",
+    "Using the 2x or optical telephoto lens creates much cleaner portraits than digital zoom"
+  ],
+  "content": "7 Smartphone Camera Tricks for Sharper Photos in Any Light\n\nMost blurry or flat smartphone photos have nothing to do with megapixels. A couple of quick habits make even a mid-range camera look dramatically sharper\n\nHere are 7 easy camera tricks you can use on your very next shot\n\n1 Wipe the Lens Every Single Time\nPocket lint and fingerprints create soft haze and streaky lights at night. A quick wipe with a clean cotton shirt instantly restores crisp contrast\n\n2 Turn On the 3x3 Gridlines\nEnable Grid in your camera settings. Placing your subject or horizon along the intersecting lines makes photos look balanced and effortless without editing\n\n3 Tap to Focus and Lower Exposure\nTap your subject to lock focus, then slide the brightness bar slightly down. Slightly darker photos keep sky details rich and prevent blown-out highlights\n\n4 Stop Pinching to Zoom\nDigital zooming crops pixels and softens detail. Instead, tap the built-in 1x, 2x, or 3x buttons to stay on sharp optical or sensor-crop focal lengths\n\n5 Use Night Mode Only When Steady\nNight Mode needs a second or two to gather light. Rest your elbows against your body or lean against a wall while shooting so the final image stays sharp\n\n6 Lock Exposure for Moving Subjects\nWhen photographing kids, pets, or street scenes, press and hold on the screen until AE/AF Lock appears. That stops the camera from flickering brightness between shots\n\n7 Shoot With Natural Window Light Indoors\nOverhead room lights create harsh shadows and grainy textures. Stand near a window facing the light for clean skin tones and natural depth\n\nVerdict\nBetter smartphone photography comes from light, stability, and simple built-in controls—not expensive upgrades. Follow SmartphoneHacks247 for more practical camera guides"
+    },
+    {
   "slug": "7-smart-android-battery-habits-that-actually-last-all-day",
   "title": "7 Smart Android Battery Habits That Actually Last All Day",
   "category": "Battery",
