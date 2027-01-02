@@ -1,6 +1,25 @@
 /* POSTS DATA: sab blog posts yahan hain. admin.html is file ko khud update karta hai. */
 window.POSTS = [
     {
+  "slug": "7-essential-android-privacy-settings-to-turn-off-right-now",
+  "title": "7 Essential Android Privacy Settings to Turn Off Right Now",
+  "category": "Privacy",
+  "author": "Editorial Team",
+  "date": "2027-01-02",
+  "readTime": "4 min read",
+  "views": "2,490",
+  "excerpt": "Quick built-in Android privacy settings that stop apps from tracking your location, microphone, and activity without breaking daily features",
+  "image": "file_00000000bb209211bbbd7ed97b478c76.png",
+  "featured": true,
+  "pick": true,
+  "takeaways": [
+    "Switching apps from Precise to Approximate location protects where you live and work",
+    "Reviewing the Privacy Dashboard quickly exposes apps accessing your camera or mic in the background",
+    "Deleting your advertising ID reduces cross-app tracking without affecting normal app usage"
+  ],
+  "content": "7 Essential Android Privacy Settings to Turn Off Right Now\n\nMany apps request far more permissions than they actually need to work. Spending two minutes adjusting a few built-in settings keeps your personal data much safer in 2027\n\nHere are 7 Android privacy settings worth tightening right now\n\n1 Change Precise Location to Approximate\nWeather, news, and food discovery apps rarely need your exact street address. Open Settings, go to Location, tap App Permissions, and switch non-navigation apps to Approximate location\n\n2 Check the Privacy Dashboard\nOpen Settings, go to Security and Privacy, and tap Privacy Dashboard. You can immediately see which apps accessed your microphone, camera, or location over the past 24 hours and revoke anything unusual\n\n3 Set App Permissions to Only While Using\nIf any app still has Allow All the Time permission for location or camera, switch it to Allow Only While Using the App. This stops silent tracking when the app is closed\n\n4 Delete Your Advertising ID\nGo to Settings, open Google, tap Ads, and select Delete Advertising ID. This resets and blocks ad networks from building a long-term profile across your apps\n\n5 Hide Sensitive Content on the Lock Screen\nAnyone glancing at your phone can read OTP codes and private messages from notifications. Open Notification Settings and choose Hide Sensitive Content When Locked\n\n6 Turn Off Usage and Diagnostics Sharing\nYour phone regularly sends background diagnostic reports by default. Search for Usage and Diagnostics in Settings and toggle it off if you prefer less background data sharing\n\n7 Auto-Remove Permissions for Unused Apps\nMake sure Pause App Activity If Unused is enabled in App Info. Android will automatically strip permissions and clear temporary files from apps you have not opened in months\n\nVerdict\nYou do not need paid VPNs or complex tools to protect everyday privacy on Android. Locking down these seven built-in controls takes less than three minutes and pays off all year. Follow SmartphoneHacks247 for daily practical phone guides"
+    },
+    {
   "slug": "7-safe-ways-to-free-up-phone-storage-without-deleting-photos",
   "title": "7 Safe Ways to Free Up Phone Storage Without Deleting Photos",
   "category": "Storage",
